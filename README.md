@@ -1,23 +1,23 @@
 ---
 titulo: Projeto final - Laboratório de Programação 2 (Web)
 descricao: Visão geral do projeto, integrantes, link do site publicado, do protótipo no Figma e da apresentação, além da organização do repositório.
-autores: Nome do integrante 1, Nome do integrante 2, Nome do integrante 3
+autores: Kamila Paulista, Sophia borges, João paulo
 versao: v1.0
-ultima_atualizacao: Dia/mês/ano
+ultima_atualizacao: 03/12/2026
 arquivos_relacionados: CHANGELOG.md, docs/uso-de-IA.md, docs/versoes/v1.0-final.md
 ---
 
-# [Nome do projeto]
+# Hora de Aventura
 
-[Descrição em uma ou duas frases: qual problema o site resolve e para quem.]
+Site sobre a animação Hora de aventura, contando com informações exclusivas sobre seus personagens,história,dubladores,séries e um pouco sobre os desenvolvedores do site.
 
 ## Integrantes
 
 | Nome | Onde atuou no projeto? (Mínimo de 3 frentes diferentes para cada aluno) |
 |---|---|
-| Kamila Fernanda Jesus Paulista | Figma, estrutura HTML,CSS,JavaScript e atualização da documentação do github |
-| [Nome completo] | [Ex.: estilos CSS, JS e responsividade] |
-| [Nome completo] | [Ex.: Atualização da documentação do github, interatividade em JavaScript e apresentação] |
+| Kamila Fernanda Jesus Paulista | Figma, estrutura HTML,CSS,Links de todo o site e atualização da documentação do github |
+| Sophia Rocha Borges | estilos CSS, HTML e Figma |
+| João Paulo Araujo | Figma, Java script e HTML|
 
 ## Links
 
