@@ -1,7 +1,7 @@
 ---
-titulo: Projeto final - Laboratório de Programação 2 (Web)
+titulo: Projeto final - Laboratório de Programação 2 (Hora de Aventura)
 descricao: Visão geral do projeto, integrantes, link do site publicado, do protótipo no Figma e da apresentação, além da organização do repositório.
-autores: Kamila Paulista, Sophia borges, João paulo
+autores: Kamila Paulista, Sophia Borges, João paulo
 versao: v1.0
 ultima_atualizacao: 03/12/2026
 arquivos_relacionados: CHANGELOG.md, docs/uso-de-IA.md, docs/versoes/v1.0-final.md
