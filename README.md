@@ -21,9 +21,8 @@ Site sobre a animação Hora de aventura, contando com informações exclusivas 
 
 ## Links
 
-- **Site publicado (GitHub Pages):** [https://USUARIO.github.io/projeto-final-lp2/](https://USUARIO.github.io/projeto-final-lp2/)
-- **Protótipo no Figma:** [link]
-- **Apresentação:** [link dos slides]
+- **Site publicado (GitHub Pages):** https://kamisbella.github.io/projeto-final-lp2/
+- **Protótipo no Figma:** https://www.figma.com/design/C6acunxB3de6bacYZO7oE0/Hora-de-aventura-job?node-id=0-1&t=1oU5Rz7RJktXDagJ-1
 
 ## Estrutura do repositório
 
